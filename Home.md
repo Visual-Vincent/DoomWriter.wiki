@@ -1,0 +1,3 @@
+# Welcome to the Doom Writer wiki!
+
+More will come here soon...
